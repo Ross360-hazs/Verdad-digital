@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Verdad Digital</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 40px;
+      text-align: center;
+    }
+    nav {
+      background-color: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 30px;
+    }
+    footer {
+      background-color: #ecf0f1;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #7f8c8d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Verdad Digital</h1>
+    <p>Aprende a identificar noticias falsas y proteger tu mente en la era digital</p>
+  </header>
+
+  <nav>
+    <a href="#que-es">¿Qué es una noticia falsa?</a>
+    <a href="#como-detectarlas">Cómo detectarlas</a>
+    <a href="#recursos">Recursos útiles</a>
+  </nav>
+
+  <section id="que-es">
+    <h2>¿Qué es una noticia falsa?</h2>
+    <p>Las noticias falsas son contenidos creados para engañar, manipular o generar confusión. Circulan principalmente en redes sociales y pueden influir en decisiones políticas, salud pública y percepción social.</p>
+  </section>
+
+  <section id="como-detectarlas">
+    <h2>Cómo detectar noticias falsas</h2>
+    <ul>
+      <li>🔍 Verifica la fuente: ¿Es confiable y reconocida?</li>
+      <li>📅 Revisa la fecha: ¿Es actual o reciclada?</li>
+      <li>🧠 Usa el pensamiento crítico: ¿Suena demasiado extremo o emocional?</li>
+      <li>🔗 Busca otras versiones: ¿Otros medios lo reportan igual?</li>
+    </ul>
+  </section>
+
+  <section id="recursos">
+    <h2>Recursos útiles</h2>
+    <p>Visita plataformas como <a href="https://chequeado.com" target="_blank">Chequeado</a> o <a href="https://maldita.es" target="_blank">Maldita</a> para verificar información. También puedes usar extensiones como “NewsGuard” para evaluar la credibilidad de sitios web.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Verdad Digital. Proyecto educativo sin fines de lucro.</p>
+  </footer>
+</body>
+</html>
